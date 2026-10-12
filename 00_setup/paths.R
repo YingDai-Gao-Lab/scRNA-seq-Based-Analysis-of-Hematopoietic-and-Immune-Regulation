@@ -37,9 +37,8 @@ sample_ids <- c(CON = "CON_T", FRESH = "Fresh_T", WZT = "Microniche_T")
 # -----------------------------------------------------------------------------
 # Gene signature tables (.xlsx)
 # -----------------------------------------------------------------------------
-sig_cytokine_xlsx <- file.path(dir_signatures, "T_cytokines_pathways.xlsx")  # from upstream "250223- T_cytokines and pathways_for WW.xlsx" sheet 4
-sig_treg_xlsx     <- file.path(dir_signatures, "Treg_signature.xlsx")          # from upstream "marker.xlsx" sheet 5
-sig_panel_xlsx    <- file.path(dir_signatures, "41467_2021_23324_MOESM4_ESM.xlsx")  # NOT used by Fig5 — kept only for reference
+sig_cytokine_xlsx <- file.path(dir_signatures, "T_cytokines_pathways.xlsx")  
+sig_treg_xlsx     <- file.path(dir_signatures, "Treg_signature.xlsx")          
 
 # -----------------------------------------------------------------------------
 # CellPhoneDB v4 outputs
