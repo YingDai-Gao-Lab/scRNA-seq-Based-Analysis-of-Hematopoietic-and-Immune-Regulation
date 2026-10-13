@@ -5,7 +5,7 @@
 INSTALL_MISSING <- FALSE   # set TRUE once to install everything; keep FALSE in scripts
 
 cran_packages <- c(
-  "Seurat",            # >= 5.0
+  "Seurat",           
   "SingleCellExperiment",
   "dplyr",
   "ggplot2",
