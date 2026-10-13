@@ -41,7 +41,7 @@ sig_cytokine_xlsx <- file.path(dir_signatures, "T_cytokines_pathways.xlsx")
 sig_treg_xlsx     <- file.path(dir_signatures, "Treg_signature.xlsx")          
 
 # -----------------------------------------------------------------------------
-# CellPhoneDB v4 outputs
+# CellPhoneDB v5 outputs
 # -----------------------------------------------------------------------------
 cpdb_pvalues <- file.path(dir_cpdb_in, "statistical_analysis_pvalues.txt")
 cpdb_means   <- file.path(dir_cpdb_in, "statistical_analysis_means.txt")
